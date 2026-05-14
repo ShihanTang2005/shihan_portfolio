@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shihan Tang | Robotics & Autonomous Systems</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 24px;
+    }
+
+    .hero {
+      padding: 80px 0 50px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      color: #93c5fd;
+    }
+
+    h3 {
+      margin-bottom: 12px;
+      color: #bfdbfe;
+    }
+
+    p {
+      margin-bottom: 16px;
+      color: #cbd5e1;
+    }
+
+    .tagline {
+      font-size: 1.2rem;
+      color: #93c5fd;
+      margin-bottom: 24px;
+    }
+
+    .buttons {
+      margin-top: 24px;
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      background: #2563eb;
+      color: white;
+      transition: 0.2s;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+
+    .section {
+      margin-top: 70px;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 24px;
+      border-radius: 16px;
+      border: 1px solid #334155;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      color: #cbd5e1;
+    }
+
+    .footer {
+      margin-top: 80px;
+      text-align: center;
+      color: #64748b;
+      font-size: 0.9rem;
+    }
+
+    a {
+      color: #93c5fd;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <section class="hero">
+      <h1>Shihan Tang</h1>
+      <p class="tagline">
+        Robotics & Autonomous Systems Engineer
+      </p>
+
+      <p>
+        University of Michigan & Shanghai Jiao Tong University student focused on
+        autonomous robotics, robotic software systems, embedded platforms, and reinforcement learning.
+      </p>
+
+      <div class="buttons">
+        <a class="btn" href="https://github.com/YOUR_USERNAME" target="_blank">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank">LinkedIn</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>About</h2>
+      <p>
+        I currently work on autonomous navigation and robotic platform development at DASC Lab.
+        My interests include robotic middleware integration, reinforcement learning for navigation,
+        ROS2-based robotic systems, and embedded autonomous platforms.
+      </p>
+
+      <p>
+        Previously, I worked on competitive robotic systems in the SJTU RoboMaster team,
+        developing embedded control systems, robotic arm kinematics, and motion control architectures.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Projects</h2>
+
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Autonomous Rover Platform</h3>
+          <p>
+            Revived and integrated a Raspberry Pi + Pixhawk based autonomous rover platform.
+          </p>
+          <ul>
+            <li>ROS2 integration</li>
+            <li>Robotic middleware communication</li>
+            <li>Linux onboard systems</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>RL Navigation Pipeline</h3>
+          <p>
+            Containerized reinforcement learning navigation workflows across Gazebo and Isaac Lab.
+          </p>
+          <ul>
+            <li>ROS2 simulation</li>
+            <li>Docker deployment</li>
+            <li>RL-based navigation validation</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>RoboMaster Robotics</h3>
+          <p>
+            Developed robotic arm embedded systems and motion control architectures.
+          </p>
+          <ul>
+            <li>STM32 embedded systems</li>
+            <li>Motor control</li>
+            <li>Mecanum & Swerve chassis</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Technical Skills</h2>
+
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Robotics Software</h3>
+          <ul>
+            <li>ROS2</li>
+            <li>MoveIt2</li>
+            <li>Gazebo</li>
+            <li>NVIDIA Isaac Lab</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Programming</h3>
+          <ul>
+            <li>C++</li>
+            <li>Python</li>
+            <li>STM32 Embedded Development</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Systems</h3>
+          <ul>
+            <li>Linux</li>
+            <li>Docker</li>
+            <li>PX4</li>
+            <li>Raspberry Pi</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="footer">
+      <p>Built by Shihan Tang</p>
+    </div>
+
+  </div>
+</body>
+</html>
