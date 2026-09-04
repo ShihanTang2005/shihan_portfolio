@@ -3,8 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shihan Tang | Robotics & Autonomous Systems</title>
+  <title>Shihan Tang | Robotics &amp; Autonomous Systems</title>
   <style>
+    :root {
+      --bg: #10131c;
+      --panel: #181f2e;
+      --panel-soft: #121a27;
+      --line: #2f3b4e;
+      --text: #e5e7eb;
+      --muted: #b7c2d5;
+      --blue: #93c5fd;
+      --blue-strong: #2563eb;
+      --teal: #5eead4;
+    }
+
     * {
       margin: 0;
       padding: 0;
@@ -13,15 +25,28 @@
 
     body {
       font-family: Arial, Helvetica, sans-serif;
-      background: #0f172a;
-      color: #e2e8f0;
+      background: var(--bg);
+      color: var(--text);
       line-height: 1.6;
+      overflow-x: hidden;
     }
 
     .container {
+      width: 100%;
       max-width: 1000px;
       margin: auto;
       padding: 40px 24px;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    p,
+    li,
+    a,
+    span {
+      overflow-wrap: break-word;
     }
 
     .hero {
@@ -36,22 +61,22 @@
     h2 {
       font-size: 1.8rem;
       margin-bottom: 20px;
-      color: #93c5fd;
+      color: var(--blue);
     }
 
     h3 {
       margin-bottom: 12px;
-      color: #bfdbfe;
+      color: #dbeafe;
     }
 
     p {
       margin-bottom: 16px;
-      color: #cbd5e1;
+      color: var(--muted);
     }
 
     .tagline {
       font-size: 1.2rem;
-      color: #93c5fd;
+      color: var(--blue);
       margin-bottom: 24px;
     }
 
@@ -65,8 +90,8 @@
     .btn {
       text-decoration: none;
       padding: 12px 20px;
-      border-radius: 10px;
-      background: #2563eb;
+      border-radius: 8px;
+      background: var(--blue-strong);
       color: white;
       transition: 0.2s;
       font-weight: bold;
@@ -82,15 +107,100 @@
 
     .card-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
       gap: 20px;
     }
 
     .card {
-      background: #1e293b;
+      background: var(--panel);
       padding: 24px;
-      border-radius: 16px;
-      border: 1px solid #334155;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+    }
+
+    .video-groups {
+      display: grid;
+      gap: 32px;
+    }
+
+    .video-group {
+      display: grid;
+      gap: 16px;
+    }
+
+    .group-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 10px;
+    }
+
+    .group-heading h3 {
+      margin-bottom: 0;
+    }
+
+    .group-heading span {
+      color: var(--teal);
+      font-size: 0.9rem;
+      font-weight: bold;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .demo-card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .video-frame {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background:
+        linear-gradient(135deg, rgba(94, 234, 212, 0.16), rgba(147, 197, 253, 0.08)),
+        var(--panel-soft);
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+
+    .video-frame video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      background: #05070c;
+    }
+
+    .video-frame--black-bars {
+      background: #05070c;
+    }
+
+    .demo-copy {
+      padding: 18px 20px 20px;
+    }
+
+    .demo-copy h4 {
+      color: var(--text);
+      font-size: 1.02rem;
+      margin-bottom: 8px;
+    }
+
+    .demo-copy p {
+      margin-bottom: 0;
+      font-size: 0.95rem;
     }
 
     ul {
@@ -99,7 +209,7 @@
 
     li {
       margin-bottom: 8px;
-      color: #cbd5e1;
+      color: var(--muted);
     }
 
     .footer {
@@ -110,7 +220,27 @@
     }
 
     a {
-      color: #93c5fd;
+      color: var(--blue);
+    }
+
+    @media (max-width: 720px) {
+      .hero {
+        padding-top: 52px;
+      }
+
+      h1 {
+        font-size: 2.35rem;
+      }
+
+      .group-heading {
+        display: grid;
+        gap: 4px;
+      }
+
+      .demo-grid {
+        grid-template-columns: 1fr;
+      }
+
     }
   </style>
 </head>
@@ -120,11 +250,11 @@
     <section class="hero">
       <h1>Shihan Tang</h1>
       <p class="tagline">
-        Robotics & Autonomous Systems Engineer
+        Robotics &amp; Autonomous Systems Engineer
       </p>
 
       <p>
-        University of Michigan & Shanghai Jiao Tong University student focused on
+        University of Michigan &amp; Shanghai Jiao Tong University student focused on
         autonomous robotics, robotic software systems, embedded platforms, and reinforcement learning.
       </p>
 
@@ -186,8 +316,95 @@
           <ul>
             <li>STM32 embedded systems</li>
             <li>Motor control</li>
-            <li>Mecanum & Swerve chassis</li>
+            <li>Robotic arm kinematics & dynamics</li>
+            <li>Mecanum &amp; Swerve chassis</li>
           </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Field Videos</h2>
+
+      <div class="video-groups">
+
+        <div class="video-group">
+          <div class="group-heading">
+            <h3>RoboMaster Manipulation</h3>
+            <span>Arm control</span>
+          </div>
+
+          <div class="demo-grid">
+
+            <article class="demo-card">
+              <div class="video-frame video-frame--black-bars" aria-label="Video for mechanical arm self-weight compensation">
+                <video controls preload="metadata" playsinline>
+                  <source src="assets/videos/robomaster-gravity-compensation.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="demo-copy">
+                <h4>Mechanical Arm Self-Weight Compensation</h4>
+                <p>
+                  Demonstrates gravity compensation behavior and stable arm holding under embedded motor control.
+                </p>
+              </div>
+            </article>
+
+            <article class="demo-card">
+              <div class="video-frame" aria-label="Video for small arm teleoperating a larger arm">
+                <video controls preload="metadata" playsinline>
+                  <source src="assets/videos/robomaster-teleoperation.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="demo-copy">
+                <h4>Small-Arm to Large-Arm Teleoperation</h4>
+                <p>
+                  Shows master-slave motion mapping from a compact input arm to the larger robotic arm.
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="video-group">
+          <div class="group-heading">
+            <h3>DASC Lab Rover</h3>
+            <span>Obstacle response</span>
+          </div>
+
+          <div class="demo-grid">
+
+            <article class="demo-card">
+              <div class="video-frame" aria-label="Video for rover responding to three human obstacles">
+                <video controls preload="metadata" playsinline>
+                  <source src="assets/videos/rover-three-obstacles.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="demo-copy">
+                <h4>Rover Reaction With Three Obstacles</h4>
+                <p>
+                  Overhead view of the rover reacting to multiple people placed as moving field obstacles.
+                </p>
+              </div>
+            </article>
+
+            <article class="demo-card">
+              <div class="video-frame" aria-label="Video for rover responding to one human obstacle">
+                <video controls preload="metadata" playsinline>
+                  <source src="assets/videos/rover-single-obstacle.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="demo-copy">
+                <h4>Rover Reaction With One Obstacle</h4>
+                <p>
+                  Single-obstacle test highlighting the rover's response behavior during real-world validation.
+                </p>
+              </div>
+            </article>
+
+          </div>
         </div>
 
       </div>
@@ -201,10 +418,9 @@
         <div class="card">
           <h3>Robotics</h3>
           <ul>
-            <li>ROS2</li>
-            <li>MoveIt2</li>
-            <li>Gazebo</li>
-            <li>Reinforement Learning</li>
+            <li>Robotic Dynamics & Kinematics</li>
+            <li>Rviz & Gazebo</li>
+            <li>Reinforcement Learning</li>
           </ul>
         </div>
 
@@ -221,8 +437,8 @@
           <h3>Systems</h3>
           <ul>
             <li>Linux</li>
-            <li>Docker</li>
-            <li>PX4</li>
+            <li>ROS2</li>
+            <li>Pixhawk Flight Controller</li>
             <li>STM32</li>
             <li>Raspberry Pi</li>
           </ul>
